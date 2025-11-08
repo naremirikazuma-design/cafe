@@ -1,0 +1,153 @@
+@charset "utf-8";
+
+body{
+  margin: 0;
+}
+
+/* ヘッダー要素 */
+header {
+  width: 100%;
+  height: 300px;
+  background: url(background.jpg) ;
+  background-size: cover;
+  background-position: center;
+}
+.cafe_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+/* .itemleft {
+  flex: 1;
+  text-align: center;
+} */
+.itemleft h1 {
+  display: inline-block;
+  color: #fff8e7;
+  font-size: 34px;
+  font-weight: bold;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 10px 20px;
+  border-radius: 12px;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 6px #000;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.itemright {
+  display: flex;
+  gap: 20px;
+}
+.itemright a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+.itemright a:hover {
+  background-color: #ff6600;
+  border-radius: 4px;
+  padding: 4px 8px;
+}
+
+header h2 {
+  font-size: 18px;
+  text-align: center;
+  margin-top: 120px;
+  color: #fdf8f5
+}
+
+
+/* ここからnav要素 */
+.beanslist {
+  margin: 0;
+  list-style-type: none;
+  text-align: center;
+}
+.beanslist li {
+  width: 150px;
+  display: inline-block;
+  margin-left: 20px;
+  list-style: none; 
+  border-left: 1px dotted black;
+}
+.last_child {
+  border-right: 1px dotted black;
+}
+
+section {
+  margin-top: 20px;
+}
+/* メインとサブ要素をdivでフレックスコンテナ */
+.container {
+  width: 800px;
+  margin: 0 auto;
+  display: flex;
+}
+.item1 {
+  width: 70%;
+  text-align: center;
+
+}
+.item1 h2 {
+  text-align: center;
+  border-bottom: 1px solid navy;
+}
+
+/* ここは aside部分 */
+.item2 h3 {
+  font-size :15px;
+  text-align: center;
+}
+.item2 {
+  width: 25%;
+}
+.item2 .list  {
+  list-style-type: none;
+}
+.list li {
+  border-bottom: 1px dotted black;
+}
+.list a {
+  text-decoration: none;  
+  color:rgb(0, 0, 0)
+}
+.item2 .list li a:hover {
+  background: #ff6600;
+  color: white;
+}
+
+/* ariticle 部分 */
+.article_container {
+display: flex;
+text-align: center;
+gap: 10px;
+} 
+
+.article_item {
+  width: 47%;
+}
+.article_item img{
+  width: 99%;
+}
+
+footer {
+  background-color: #412a00e5;   
+  color: #f0f0f0;           
+  padding: 20px 0;
+  text-align: center;       
+  font-size: 14px;
+}
+.footer-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.footer-nav a {
+  color: #f0f0f0;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+.footer-nav a:hover {
+  color: #ffd700; 
+}
